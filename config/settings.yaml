@@ -1,0 +1,22 @@
+project:
+  name: "CARYE-SAIFF-BFEA-EJ"
+  full_title: "Community Affordable Rural Youth Agricultural Sustainable Aquaculture, Inland Fisheries, Small-Scale Fish Farming & Blue Food Economic Justice Innovation Agent"
+  agent_number: 67
+  version: "1.0.0"
+  operating_model: "local-first, synthetic-first, zero-cost, evidence-based, commons-protecting, human-governed"
+  primary_geography: "Rural and peri-urban Indonesia"
+  seed: 672026
+  fictional_communities_count: 12
+
+governance:
+  synthetic_flag_required: true
+  default_evidence_status: "SYNTHETIC_PILOT"
+  zero_cost_baseline: true
+  human_approval_required_for_field_ops: true
+  allow_pii: false
+
+database:
+  duckdb_path: "data/outputs/carye_aquaculture.duckdb"
+  sqlite_path: "data/outputs/carye_aquaculture.sqlite"
+  csv_encoding: "utf-8"
+  numeric_only_currency: true

@@ -1,0 +1,32 @@
+hard_blocking_rules:
+  - rule_id: "BLK-01"
+    domain: "species_legality"
+    description: "Block any recommendation involving prohibited/invasive species under Permen KP 19/2020."
+  - rule_id: "BLK-02"
+    domain: "environmental_effluent"
+    description: "Block any system discharging untreated wastewater into public rivers, lakes, or wetlands."
+  - rule_id: "BLK-03"
+    domain: "water_carrying_capacity"
+    description: "Block any site where water abstraction exceeds sustainable watershed carrying capacity."
+  - rule_id: "BLK-04"
+    domain: "biosecurity_diagnosis"
+    description: "Block any disease treatment or antibiotic prescription without confirmed lab diagnosis."
+  - rule_id: "BLK-05"
+    domain: "labour_rights"
+    description: "Block any youth role classified as paid employment that lacks a paying employer/customer or relies on unpaid/disguised labour."
+  - rule_id: "BLK-06"
+    domain: "privacy_pii"
+    description: "Block any dataset or output containing real-world PII (names, NIK, phone numbers, exact farm GPS)."
+  - rule_id: "BLK-07"
+    domain: "synthetic_separation"
+    description: "Block any record missing synthetic_flag or conflating synthetic scenarios with observed statistics."
+  - rule_id: "BLK-08"
+    domain: "debt_safety"
+    description: "Block any enterprise recommendation relying on high-interest predatory credit."
+
+thresholds:
+  max_stocking_density_le_per_m3_low_capex: 120
+  max_stocking_density_nila_per_m3_low_capex: 40
+  min_survival_rate_viable_pct: 70.0
+  max_fcr_threshold: 2.2
+  min_wage_to_benchmark_ratio: 1.0

@@ -1,0 +1,134 @@
+{
+  "properties": {
+    "record_id": {
+      "title": "Record Id",
+      "type": "string"
+    },
+    "community_id": {
+      "title": "Community Id",
+      "type": "string"
+    },
+    "scenario_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Scenario Id"
+    },
+    "source_type": {
+      "default": "SYNTHETIC_GENERATOR_V1",
+      "title": "Source Type",
+      "type": "string"
+    },
+    "evidence_status": {
+      "default": "SYNTHETIC_PILOT",
+      "enum": [
+        "SYNTHETIC_PILOT",
+        "OFFICIAL_PUBLISHED",
+        "VERIFIED_FIELD",
+        "MODELLED_ESTIMATE",
+        "SCENARIO_ASSUMPTION",
+        "INDEPENDENTLY_VALIDATED"
+      ],
+      "title": "Evidence Status",
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "default": true,
+      "title": "Synthetic Flag",
+      "type": "boolean"
+    },
+    "observation_date": {
+      "default": "2026-12-11",
+      "title": "Observation Date",
+      "type": "string"
+    },
+    "geographical_scope": {
+      "default": "RURAL_INDONESIA_SYNTHETIC",
+      "title": "Geographical Scope",
+      "type": "string"
+    },
+    "data_quality_status": {
+      "default": "VALIDATED_SYNTHETIC",
+      "enum": [
+        "VALIDATED_SYNTHETIC",
+        "PROVISIONAL",
+        "FLAGGED"
+      ],
+      "title": "Data Quality Status",
+      "type": "string"
+    },
+    "validation_status": {
+      "default": "PASSED",
+      "enum": [
+        "PASSED",
+        "BLOCKED",
+        "PENDING_HUMAN_REVIEW"
+      ],
+      "title": "Validation Status",
+      "type": "string"
+    },
+    "created_at": {
+      "default": "2026-12-11T00:00:00Z",
+      "title": "Created At",
+      "type": "string"
+    },
+    "updated_at": {
+      "default": "2026-12-11T00:00:00Z",
+      "title": "Updated At",
+      "type": "string"
+    },
+    "equipment_type": {
+      "enum": [
+        "VENTURI_AERATOR",
+        "SOLAR_DC_PUMP",
+        "GRAVITY_BIOFILTER",
+        "HARVEST_NET",
+        "WATER_TEST_KIT",
+        "TARPAULIN_LINER",
+        "PLUMBING_KIT"
+      ],
+      "title": "Equipment Type",
+      "type": "string"
+    },
+    "purchase_cost_idr": {
+      "minimum": 0,
+      "title": "Purchase Cost Idr",
+      "type": "number"
+    },
+    "useful_life_months": {
+      "exclusiveMinimum": 0,
+      "title": "Useful Life Months",
+      "type": "integer"
+    },
+    "locally_repairable": {
+      "title": "Locally Repairable",
+      "type": "boolean"
+    },
+    "shared_cooperative_asset": {
+      "title": "Shared Cooperative Asset",
+      "type": "boolean"
+    },
+    "youth_repair_role_viable": {
+      "title": "Youth Repair Role Viable",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "record_id",
+    "community_id",
+    "equipment_type",
+    "purchase_cost_idr",
+    "useful_life_months",
+    "locally_repairable",
+    "shared_cooperative_asset",
+    "youth_repair_role_viable"
+  ],
+  "title": "EquipmentScenario",
+  "type": "object"
+}

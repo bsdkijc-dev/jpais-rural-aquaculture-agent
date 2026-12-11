@@ -1,0 +1,134 @@
+{
+  "properties": {
+    "record_id": {
+      "title": "Record Id",
+      "type": "string"
+    },
+    "community_id": {
+      "title": "Community Id",
+      "type": "string"
+    },
+    "scenario_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Scenario Id"
+    },
+    "source_type": {
+      "default": "SYNTHETIC_GENERATOR_V1",
+      "title": "Source Type",
+      "type": "string"
+    },
+    "evidence_status": {
+      "default": "SYNTHETIC_PILOT",
+      "enum": [
+        "SYNTHETIC_PILOT",
+        "OFFICIAL_PUBLISHED",
+        "VERIFIED_FIELD",
+        "MODELLED_ESTIMATE",
+        "SCENARIO_ASSUMPTION",
+        "INDEPENDENTLY_VALIDATED"
+      ],
+      "title": "Evidence Status",
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "default": true,
+      "title": "Synthetic Flag",
+      "type": "boolean"
+    },
+    "observation_date": {
+      "default": "2026-12-11",
+      "title": "Observation Date",
+      "type": "string"
+    },
+    "geographical_scope": {
+      "default": "RURAL_INDONESIA_SYNTHETIC",
+      "title": "Geographical Scope",
+      "type": "string"
+    },
+    "data_quality_status": {
+      "default": "VALIDATED_SYNTHETIC",
+      "enum": [
+        "VALIDATED_SYNTHETIC",
+        "PROVISIONAL",
+        "FLAGGED"
+      ],
+      "title": "Data Quality Status",
+      "type": "string"
+    },
+    "validation_status": {
+      "default": "PASSED",
+      "enum": [
+        "PASSED",
+        "BLOCKED",
+        "PENDING_HUMAN_REVIEW"
+      ],
+      "title": "Validation Status",
+      "type": "string"
+    },
+    "created_at": {
+      "default": "2026-12-11T00:00:00Z",
+      "title": "Created At",
+      "type": "string"
+    },
+    "updated_at": {
+      "default": "2026-12-11T00:00:00Z",
+      "title": "Updated At",
+      "type": "string"
+    },
+    "asset_type": {
+      "enum": [
+        "COMMUNITY_HATCHERY",
+        "SHARED_WATER_LAB_KIT",
+        "SHARED_PUMP_AERATOR_POOL",
+        "REPAIR_WORKSHOP",
+        "COLLECTIVE_FEED_STORE",
+        "SHARED_HARVEST_COLD_BOX"
+      ],
+      "title": "Asset Type",
+      "type": "string"
+    },
+    "coordinating_agent": {
+      "enum": [
+        "AGENT_31",
+        "AGENT_53",
+        "AGENT_60"
+      ],
+      "title": "Coordinating Agent",
+      "type": "string"
+    },
+    "capex_per_member_idr": {
+      "minimum": 0,
+      "title": "Capex Per Member Idr",
+      "type": "number"
+    },
+    "cost_reduction_vs_individual_pct": {
+      "maximum": 100,
+      "minimum": 0,
+      "title": "Cost Reduction Vs Individual Pct",
+      "type": "number"
+    },
+    "democratic_governance_rules": {
+      "title": "Democratic Governance Rules",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "record_id",
+    "community_id",
+    "asset_type",
+    "coordinating_agent",
+    "capex_per_member_idr",
+    "cost_reduction_vs_individual_pct",
+    "democratic_governance_rules"
+  ],
+  "title": "CooperativeInfrastructureScenario",
+  "type": "object"
+}

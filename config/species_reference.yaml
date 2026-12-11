@@ -1,0 +1,149 @@
+species:
+  - species_id: "SP-CLARIAS-GARIEPINUS"
+    common_name_id: "Lele Dumbo / Lele Sangkuriang"
+    scientific_name: "Clarias gariepinus"
+    native_status: "INTRODUCED_ESTABLISHED"
+    prohibited_permen_kp_19_2020: false
+    temp_min_c: 24.0
+    temp_max_c: 32.0
+    do_min_mg_l: 3.0
+    ph_min: 6.5
+    ph_max: 8.5
+    ammonia_max_mg_l: 0.05
+    cycle_days_min: 75
+    cycle_days_max: 105
+    target_fcr_min: 1.0
+    target_fcr_max: 1.35
+    nutritional_affordability_tier: "HIGH_AFFORDABILITY"
+
+  - species_id: "SP-OREOCHROMIS-NILOTICUS"
+    common_name_id: "Ikan Nila"
+    scientific_name: "Oreochromis niloticus"
+    native_status: "INTRODUCED_ESTABLISHED"
+    prohibited_permen_kp_19_2020: false
+    temp_min_c: 25.0
+    temp_max_c: 32.0
+    do_min_mg_l: 4.0
+    ph_min: 6.5
+    ph_max: 8.5
+    ammonia_max_mg_l: 0.03
+    cycle_days_min: 110
+    cycle_days_max: 150
+    target_fcr_min: 1.2
+    target_fcr_max: 1.6
+    nutritional_affordability_tier: "HIGH_AFFORDABILITY"
+
+  - species_id: "SP-OSPHRONEMUS-GORAMY"
+    common_name_id: "Ikan Gurame"
+    scientific_name: "Osphronemus goramy"
+    native_status: "NATIVE"
+    prohibited_permen_kp_19_2020: false
+    temp_min_c: 24.0
+    temp_max_c: 30.0
+    do_min_mg_l: 4.0
+    ph_min: 6.5
+    ph_max: 8.0
+    ammonia_max_mg_l: 0.02
+    cycle_days_min: 210
+    cycle_days_max: 300
+    target_fcr_min: 1.4
+    target_fcr_max: 2.0
+    nutritional_affordability_tier: "MEDIUM_HIGH_VALUE"
+
+  - species_id: "SP-CYPRINUS-CARPIO"
+    common_name_id: "Ikan Mas"
+    scientific_name: "Cyprinus carpio"
+    native_status: "INTRODUCED_ESTABLISHED"
+    prohibited_permen_kp_19_2020: false
+    temp_min_c: 22.0
+    temp_max_c: 30.0
+    do_min_mg_l: 4.5
+    ph_min: 6.5
+    ph_max: 8.2
+    ammonia_max_mg_l: 0.02
+    cycle_days_min: 120
+    cycle_days_max: 165
+    target_fcr_min: 1.3
+    target_fcr_max: 1.8
+    nutritional_affordability_tier: "MEDIUM_AFFORDABILITY"
+
+  - species_id: "SP-PANGASIANODON-HYPOPHTHALMUS"
+    common_name_id: "Ikan Patin Siam"
+    scientific_name: "Pangasianodon hypophthalmus"
+    native_status: "INTRODUCED_ESTABLISHED"
+    prohibited_permen_kp_19_2020: false
+    temp_min_c: 25.0
+    temp_max_c: 32.0
+    do_min_mg_l: 3.5
+    ph_min: 6.5
+    ph_max: 8.5
+    ammonia_max_mg_l: 0.04
+    cycle_days_min: 150
+    cycle_days_max: 210
+    target_fcr_min: 1.3
+    target_fcr_max: 1.7
+    nutritional_affordability_tier: "HIGH_AFFORDABILITY"
+
+  - species_id: "SP-BARBONYMUS-SCHWANENFELDII"
+    common_name_id: "Ikan Lampam / Tengadak"
+    scientific_name: "Barbonymus schwanenfeldii"
+    native_status: "NATIVE"
+    prohibited_permen_kp_19_2020: false
+    temp_min_c: 24.0
+    temp_max_c: 30.0
+    do_min_mg_l: 4.5
+    ph_min: 6.5
+    ph_max: 7.8
+    ammonia_max_mg_l: 0.02
+    cycle_days_min: 150
+    cycle_days_max: 210
+    target_fcr_min: 1.3
+    target_fcr_max: 1.8
+    nutritional_affordability_tier: "HIGH_LOCAL_COMMONS"
+
+  - species_id: "SP-ANABAS-TESTUDINEUS"
+    common_name_id: "Ikan Betok / Papuyu"
+    scientific_name: "Anabas testudineus"
+    native_status: "NATIVE"
+    prohibited_permen_kp_19_2020: false
+    temp_min_c: 25.0
+    temp_max_c: 32.0
+    do_min_mg_l: 2.5
+    ph_min: 5.5
+    ph_max: 7.8
+    ammonia_max_mg_l: 0.05
+    cycle_days_min: 150
+    cycle_days_max: 210
+    target_fcr_min: 1.4
+    target_fcr_max: 1.9
+    nutritional_affordability_tier: "HIGH_LOCAL_COMMONS"
+
+  - species_id: "SP-TRICHOPODUS-PECTORALIS"
+    common_name_id: "Ikan Sepat Siam"
+    scientific_name: "Trichopodus pectoralis"
+    native_status: "INTRODUCED_ESTABLISHED"
+    prohibited_permen_kp_19_2020: false
+    temp_min_c: 25.0
+    temp_max_c: 31.0
+    do_min_mg_l: 2.8
+    ph_min: 6.0
+    ph_max: 8.0
+    ammonia_max_mg_l: 0.04
+    cycle_days_min: 140
+    cycle_days_max: 180
+    target_fcr_min: 1.3
+    target_fcr_max: 1.8
+    nutritional_affordability_tier: "HIGH_AFFORDABILITY"
+
+prohibited_invasive_reference_permen_kp_19_2020:
+  - "Arapaima gigas"
+  - "Arapaima leptosoma"
+  - "Amphilophus citrinellus"
+  - "Amphilophus labiatus"
+  - "Cichlasoma trimaculatum"
+  - "Cichla ocellaris"
+  - "Channa argus"
+  - "Channa marulius"
+  - "Hydrocynus vittatus"
+  - "Hydrocynus goliath"
+  - "Parachromis managuensis"

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or synthetic dataset, please cite it as below."
+title: "CARYE-SAIFF-BFEA-EJ v1.0 (Micro-Agent 67): Rural Youth Sustainable Aquaculture & Blue Food Economic Justice"
+version: "1.0.0"
+date-released: "2026-12-11"
+authors:
+  - family-names: "Mustafa"
+    given-names: "Cecep"
+repository-code: "https://github.com/bsdkijc-dev/jpais-rural-aquaculture-agent"
+license: "MIT"

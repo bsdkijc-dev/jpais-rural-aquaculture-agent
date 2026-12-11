@@ -1,0 +1,127 @@
+{
+  "properties": {
+    "record_id": {
+      "title": "Record Id",
+      "type": "string"
+    },
+    "community_id": {
+      "title": "Community Id",
+      "type": "string"
+    },
+    "scenario_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Scenario Id"
+    },
+    "source_type": {
+      "default": "SYNTHETIC_GENERATOR_V1",
+      "title": "Source Type",
+      "type": "string"
+    },
+    "evidence_status": {
+      "default": "SYNTHETIC_PILOT",
+      "enum": [
+        "SYNTHETIC_PILOT",
+        "OFFICIAL_PUBLISHED",
+        "VERIFIED_FIELD",
+        "MODELLED_ESTIMATE",
+        "SCENARIO_ASSUMPTION",
+        "INDEPENDENTLY_VALIDATED"
+      ],
+      "title": "Evidence Status",
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "default": true,
+      "title": "Synthetic Flag",
+      "type": "boolean"
+    },
+    "observation_date": {
+      "default": "2026-12-11",
+      "title": "Observation Date",
+      "type": "string"
+    },
+    "geographical_scope": {
+      "default": "RURAL_INDONESIA_SYNTHETIC",
+      "title": "Geographical Scope",
+      "type": "string"
+    },
+    "data_quality_status": {
+      "default": "VALIDATED_SYNTHETIC",
+      "enum": [
+        "VALIDATED_SYNTHETIC",
+        "PROVISIONAL",
+        "FLAGGED"
+      ],
+      "title": "Data Quality Status",
+      "type": "string"
+    },
+    "validation_status": {
+      "default": "PASSED",
+      "enum": [
+        "PASSED",
+        "BLOCKED",
+        "PENDING_HUMAN_REVIEW"
+      ],
+      "title": "Validation Status",
+      "type": "string"
+    },
+    "created_at": {
+      "default": "2026-12-11T00:00:00Z",
+      "title": "Created At",
+      "type": "string"
+    },
+    "updated_at": {
+      "default": "2026-12-11T00:00:00Z",
+      "title": "Updated At",
+      "type": "string"
+    },
+    "harvest_hygiene_compliant": {
+      "title": "Harvest Hygiene Compliant",
+      "type": "boolean"
+    },
+    "ice_cold_chain_available": {
+      "title": "Ice Cold Chain Available",
+      "type": "boolean"
+    },
+    "contamination_risk_level": {
+      "enum": [
+        "LOW",
+        "MODERATE",
+        "HIGH_BLOCKED"
+      ],
+      "title": "Contamination Risk Level",
+      "type": "string"
+    },
+    "traceability_log_maintained": {
+      "title": "Traceability Log Maintained",
+      "type": "boolean"
+    },
+    "coordinating_agent": {
+      "enum": [
+        "AGENT_56",
+        "AGENT_57"
+      ],
+      "title": "Coordinating Agent",
+      "type": "string"
+    }
+  },
+  "required": [
+    "record_id",
+    "community_id",
+    "harvest_hygiene_compliant",
+    "ice_cold_chain_available",
+    "contamination_risk_level",
+    "traceability_log_maintained",
+    "coordinating_agent"
+  ],
+  "title": "FoodSafetyScenario",
+  "type": "object"
+}
